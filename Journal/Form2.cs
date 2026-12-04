@@ -16,7 +16,7 @@ namespace Journal
 {
     public partial class Form2 : Form
     {
-        OleDbConnection kon = new OleDbConnection(@"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=#");
+        OleDbConnection kon = new OleDbConnection(@"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=|DataDirectory|\TradeJournal.accdb;");
 
         public Form2()
         {
